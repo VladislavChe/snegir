@@ -1,0 +1,34 @@
+@use "../../configs/variables" as *;
+
+.footer {
+  position: relative;
+  min-height: 300px;
+
+  background-image: url("/assets/images/footer-bg.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.footer__copy {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+  color: #e6e1d5;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+@media (max-width: #{$sm}) {
+  .footer {
+    min-height: 200px;
+  }
+
+  .footer__copy {
+    font-size: 16px;
+    padding: 14px;
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "rshb-invest",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "cross-env NO_IMG_OPT=true vite build",
+    "build:img": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "glob": "^11.0.3",
+    "js-beautify": "^1.15.4",
+    "prettier": "^3.6.2",
+    "sass": "^1.93.1",
+    "sass-embedded": "^1.93.1",
+    "terser": "^5.49.0",
+    "vite": "^7.1.7",
+    "vite-plugin-full-reload": "^1.2.0",
+    "vite-plugin-imagemin": "^0.6.1"
+  },
+  "dependencies": {
+    "jquery": "^3.7.1",
+    "normalize.css": "^8.0.1",
+    "slick-carousel": "^1.8.1"
+  }
+}

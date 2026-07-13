@@ -1,0 +1,90 @@
+<section  class="section-map">
+  <div class="price">
+    <h3 class="price__title">ПРАЙС</h3>
+
+    <div class="price__container">
+
+      <div class="price__column">
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">МУЖСКАЯ СТРИЖКА</div>
+            <div class="price__value">1 400 ₽</div>
+          </div>
+        </div>
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">ДЕТСКАЯ СТРИЖКА</div>
+            <div class="price__value">1 300 ₽</div>
+          </div>
+          <div class="price__description">от 6 до 12 лет</div>
+        </div>
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">Оформление бороды</div>
+            <div class="price__value">1 200 ₽</div>
+          </div>
+        </div>
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">Отец+сын</div>
+            <div class="price__value">2 500 ₽</div>
+          </div>
+        </div>
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">Стрижка+борода</div>
+            <div class="price__value">2 500 ₽</div>
+          </div>
+        </div>
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">Камуфляж седины</div>
+            <div class="price__value">1 000 ₽</div>
+          </div>
+        </div>
+
+        <div class="price__item">
+          <div class="price__row">
+            <div class="price__name">Тонирование бороды</div>
+            <div class="price__value">900 ₽</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="price__column">
+
+      </div>
+    </div>
+  </div>
+  <div id="map" class="map"></div>
+</section>
+
+<script src="https://api-maps.yandex.ru/2.1/?apikey=b2c89876-fd09-4102-be9f-0ab1e04ba8a8&lang=ru_RU" type="text/javascript"></script>
+
+<script type="text/javascript">
+  ymaps.ready(function () {
+    var coords = [55.085734, 38.795560];
+
+    var map = new ymaps.Map("map", {
+      center: coords,
+      zoom: 17
+    });
+
+    map.behaviors.disable('scrollZoom');
+
+    var placemark = new ymaps.Placemark(coords, {
+      hintContent: "Снегирь",
+      balloonContent: "Барбершоп-Снегирь"
+    }, {
+      preset: "islands#redIcon"
+    });
+
+    map.geoObjects.add(placemark);
+  });
+</script>

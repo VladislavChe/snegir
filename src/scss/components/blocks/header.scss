@@ -1,0 +1,141 @@
+@use "../../configs/variables" as *;
+
+.header-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  background-color: $main-color;
+  z-index: 9999;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  height: 95px;
+
+  &__logo {
+    img {
+      max-height: 65px;
+      width: auto;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-align: center;
+
+    font-size: 23px;
+    font-weight: 600;
+  }
+
+  &__booking {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    font-weight: 600;
+  }
+
+  &__booking-btn {
+    padding: 10px 20px;
+
+    font-size: 23px;
+
+    border: 1.5px solid #000;
+    transition: $transition;
+
+    &:hover {
+      background-color: $primary-color;
+      border-color: $primary-color;
+      color: #fff;
+    }
+  }
+
+  &__tel {
+    font-size: 25px;
+  }
+}
+
+.mobile-info {
+  display: none;
+}
+
+@media (max-width: #{$sm}) {
+  .header {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    height: 60px;
+
+    &__logo img {
+      max-height: 40px;
+    }
+
+    &__info {
+      display: none;
+      font-size: 14px;
+    }
+
+    &__booking {
+      display: contents;
+      gap: 12px;
+    }
+
+    &__booking-btn {
+      grid-column: 3;
+      justify-self: end;
+      padding: 6px 12px;
+
+      font-size: 14px;
+    }
+
+    &__tel {
+      grid-column: 2;
+      justify-self: center;
+
+      font-size: 18px;
+    }
+  }
+
+  .mobile-info {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 0;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    background-color: $main-color;
+    z-index: 9999;
+
+    &:before {
+      content: "";
+      position: absolute;
+      top: 0;
+
+      height: 1px;
+      width: 90%;
+
+      background-color: #000000;
+      transition: translate(-50%, -50%);
+    }
+
+  }
+
+}
